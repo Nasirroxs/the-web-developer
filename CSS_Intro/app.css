@@ -1,0 +1,40 @@
+div {
+  width: 200px;
+  height: 200px;
+  background-color: #780000;
+}
+
+h1 {
+  background-color: #780000;
+  width: 200px; 
+  padding: 20px;
+}
+
+#one {
+  background-color: #b5838d;
+  border-width: 5px;
+  border-color: black;
+  border-style: solid;
+  margin-left: 10px 0px 10px; 
+  /* box-sizing: border-box; */
+}
+
+#two {
+  margin: 10px 0px 10px;
+  background-color: #c9184a;
+  border-width: 5px;
+  border-color: aqua;
+  border-style: dashed solid;
+  border-left-color: yellowgreen;
+}
+
+#three {
+  margin-inline: 10px 0px 10px;
+  background-color: #333674;
+  border: 4px solid red;
+}
+
+button {
+  margin: 10px 0px 10px;
+  padding: 0px 20px;
+}

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HTML Tasks - Example Solutions</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.5; margin: 20px; }
+    header { margin-bottom: 20px; }
+    .container { display: flex; gap: 20px; }
+    /* for task 10: two sections side-by-side */
+    .two-sections { display: flex; gap: 20px; }
+    .section { flex: 1; padding: 12px; border: 1px solid #ccc; border-radius: 6px; }
+    table { border-collapse: collapse; width: 100%; max-width: 400px; }
+    th, td { border: 1px solid #666; padding: 8px; text-align: left; }
+    .example { background: #f9f9f9; padding: 10px; border-radius: 6px; margin-bottom: 16px; }
+    label { display: block; margin-top: 6px; }
+    footer { margin-top: 30px; font-size: 0.9rem; color: #555; }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Basic structure of an HTML page -->
+  <header>
+    <h1>HTML Tasks — Example Solutions</h1>
+    <p>This page demonstrates: basic structure, forms, tables, lists, images, links, media, selects, checkboxes/radios, and dividing a page into two sections.</p>
+  </header>
+
+  <!-- 2. Form with text, password and submit -->
+  <section class="example" id="form-example">
+    <h2>Form (text, password, submit)</h2>
+    <form action="#" method="post">
+      <label for="username">Username (text):</label>
+      <input type="text" id="username" name="username" placeholder="Enter username" required>
+
+      <label for="pwd">Password:</label>
+      <input type="password" id="pwd" name="password" placeholder="Enter password" required>
+
+      <div style="margin-top:10px;">
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- 3. Table with 3 rows and 2 columns -->
+  <section class="example" id="table-example">
+    <h2>Table (3 rows × 2 columns)</h2>
+    <table>
+      <thead>
+        <tr><th>Item</th><th>Quantity</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Apples</td><td>10</td></tr>
+        <tr><td>Bananas</td><td>5</td></tr>
+        <tr><td>Oranges</td><td>8</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 4. Ordered and unordered lists -->
+  <section class="example" id="lists-example">
+    <h2>Ordered &amp; Unordered Lists</h2>
+    <h3>Unordered list</h3>
+    <ul>
+      <li>Coffee</li>
+      <li>Tea</li>
+      <li>Water</li>
+    </ul>
+
+    <h3>Ordered list</h3>
+    <ol>
+      <li>Wake up</li>
+      <li>Brush teeth</li>
+      <li>Have breakfast</li>
+    </ol>
+  </section>
+
+  <!-- 5. Image with alternate text -->
+  <section class="example" id="image-example">
+    <h2>Image with alt text</h2>
+    <img src="https://via.placeholder.com/300x150.png?text=Sample+Image" alt="Placeholder sample image showing a rectangular placeholder" width="300" height="150">
+  </section>
+
+  <!-- 6. Hyperlink that opens in a new tab -->
+  <section class="example" id="link-example">
+    <h2>Link Opening in New Tab</h2>
+    <p>Visit <a href="https://www.example.com" target="_blank" rel="noopener noreferrer">Example.com (opens in new tab)</a></p>
+  </section>
+
+  <!-- 7. Embed a video and audio file -->
+  <section class="example" id="media-example">
+    <h2>Video and Audio</h2>
+
+    <h3>Video (controls)</h3>
+    <!-- public sample video hosted by w3schools -->
+    <video controls width="480">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <h3>Audio (controls)</h3>
+    <!-- public sample audio hosted by w3schools -->
+    <audio controls>
+      <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+
+  <!-- 8. Dropdown menu using <select> -->
+  <section class="example" id="select-example">
+    <h2>Dropdown (select)</h2>
+    <label for="fruits">Choose a fruit:</label>
+    <select id="fruits" name="fruits">
+      <option value="">-- Select --</option>
+      <option value="apple">Apple</option>
+      <option value="banana">Banana</option>
+      <option value="orange">Orange</option>
+    </select>
+  </section>
+
+  <!-- 9. Input types: checkbox and radio -->
+  <section class="example" id="inputs-example">
+    <h2>Checkboxes and Radio Buttons</h2>
+
+    <form>
+      <fieldset>
+        <legend>Checkboxes (select toppings)</legend>
+        <label><input type="checkbox" name="topping" value="cheese"> Cheese</label>
+        <label><input type="checkbox" name="topping" value="pepperoni"> Pepperoni</label>
+        <label><input type="checkbox" name="topping" value="mushroom"> Mushroom</label>
+      </fieldset>
+
+      <fieldset style="margin-top:10px;">
+        <legend>Radio buttons (select size)</legend>
+        <label><input type="radio" name="size" value="small" checked> Small</label>
+        <label><input type="radio" name="size" value="medium"> Medium</label>
+        <label><input type="radio" name="size" value="large"> Large</label>
+      </fieldset>
+    </form>
+  </section>
+
+  <!-- 10. Divide a page into two sections using <div> -->
+  <section class="example" id="two-sections-example">
+    <h2>Divide page into two sections using &lt;div&gt;</h2>
+    <div class="two-sections">
+      <div class="section" id="left-section">
+        <h3>Left Section</h3>
+        <p>This is the left section. Use CSS flexbox (or floats) to place sections side by side.</p>
+      </div>
+      <div class="section" id="right-section">
+        <h3>Right Section</h3>
+        <p>This is the right section. Each div can hold content independently.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>End of examples — each block demonstrates one of the requested HTML tasks.</p>
+  </footer>
+</body>
+</html>

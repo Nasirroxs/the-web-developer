@@ -1,0 +1,46 @@
+div {
+  width: 100px;
+  height: 100px;
+  background-color: magenta; 
+  border: 2px solid black; 
+  display: inline-block;
+  margin: 10px;
+}
+
+#middle {
+    background-color: aquamarine;
+}
+
+#static #middle {
+position: static;
+top: 100px;
+}
+
+#relative #middle {
+   position: relative;
+   top: 100px; 
+   left: 100px;
+}
+
+#absolute {
+    position: relative;
+}
+
+
+/* Based on the parent relative position*/
+#absolute #middle {
+   position: absolute;
+   top: 1px;
+   left: 1px;
+}
+
+/* relative to containg block*/ 
+
+#fixed #middle {
+    position: fixed;
+    top: 0;
+    left: 0; 
+}
+
+
+

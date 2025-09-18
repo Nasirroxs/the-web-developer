@@ -1,0 +1,27 @@
+section {
+    background-color: #556556;
+    width: 800px;
+    height: 800px;
+}
+
+div {
+    background-color: #bc6c25;
+    width: 50%;
+    height: 50%;
+}
+
+#ems {
+    font-size: 20px;
+}
+
+#ems p {
+    font-size: 2em;
+} 
+
+#ems p::selection {
+    background-color: #bc6c25;
+}
+
+#rem {
+    font-size: 2rem;
+}
